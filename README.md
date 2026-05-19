@@ -177,17 +177,6 @@ if (number % 2 == 0) {
 ```
 
 ---
-
-## 📸 Screenshots
-
-> *Screenshots will be added once the app is running on a device/emulator.*
-
-| Main Screen (Calculator) | Factorial Calculator | Even / Odd Checker |
-|:---:|:---:|:---:|
-| `[Screenshot Here]` | `[Screenshot Here]` | `[Screenshot Here]` |
-
----
-
 ## 🔮 Future Improvements
 
 Here are some features that can be added to make the app even better:
