@@ -223,11 +223,11 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Rishi Jain**
 - 🎓 Student / Android Developer
-- 📧 Email: your.email@example.com
-- 🐙 GitHub: [@your-username](https://github.com/your-username)
-- 💼 LinkedIn: [Your Name](https://linkedin.com/in/your-profile)
+- 📧 Email: rishijain30a@gmail.com
+- 🐙 GitHub: [@rishijain544](https://github.com/rishijain544)
+- 💼 LinkedIn: [Rishi Jain](https://www.linkedin.com/in/rishi-jain-837b75312/)
 
 ---
 
